@@ -28,7 +28,7 @@
 ## ✨ Features
 
 - **MobileNet-style CNN Architecture** — Depthwise Separable Convolutions, 1x1 projection and identity residual shortcuts, BatchNorm, GAP, and Dropout
-- **Space-Age Industrial Studio Web UI** — Draw on an obsidian sketch pad with bounding-box auto-centering, live Top-3 softmax confidence bars, highlighted category badges, and a collapsible `28×28` input feed & telemetry console
+- **Interactive Web Demo** — Draw on the canvas with bounding-box auto-centering, live Top-3 softmax confidence bars, highlighted category badges, and a collapsible `28×28` input feed & telemetry console
 - **WebAssembly Client-Side Inference** — Runs entirely in the browser via WASM, no backend required
 - **CLI Inference** — Predict with ASCII art visualization
 - **Fully in Rust** — Training, inference, and web frontend in a unified workspace
